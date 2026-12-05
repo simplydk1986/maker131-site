@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MAKER131 — Gentle skincare from New Zealand</title>
-<meta name="description" content="MAKER131 is building NESHA, a fragrance-free skincare brand made with New Zealand ingredients for the most delicate skin, starting with babies.">
+<title>MAKER131 — Gentle skincare with New Zealand ingredients</title>
+<meta name="description" content="MAKER131 is building NESHA and Narié, gentle skincare brands made with New Zealand ingredients.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,9 +29,6 @@ header{position:sticky;top:0;z-index:10;background:rgba(247,244,238,.92);backdro
 .eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
 h1,h2,h3{font-family:"Cormorant Garamond","Noto Sans KR",serif;font-weight:500;line-height:1.2}
 h1{font-size:clamp(40px,6.4vw,72px);max-width:820px;margin:0 auto 26px}
-.verse{font-family:"Cormorant Garamond","Noto Sans KR",serif;font-style:italic;font-size:21px;line-height:1.6;color:var(--green);max-width:640px;margin:0 auto 6px}
-.cite{font-size:12px;letter-spacing:.2em;color:var(--muted);margin-bottom:34px}
-html[lang="ko"] .verse{font-family:"Noto Serif KR","Noto Sans KR",serif;font-style:normal;font-size:18px}
 .lead{font-size:17px;color:var(--muted);max-width:620px;margin:0 auto}
 .rule{width:56px;height:1px;background:var(--green);margin:40px auto 0}
 section{padding:96px 0;border-top:1px solid var(--line)}
@@ -47,9 +44,6 @@ p+p{margin-top:16px}
 .brand{background:var(--green);color:#f3efe6;border-top:none}
 .brand .label{color:#c9d6c4}
 .brand .muted{color:#c7d0c9}
-.lines{margin-top:40px;border-top:1px solid rgba(243,239,230,.25)}
-.line{display:grid;grid-template-columns:180px 1fr auto;gap:24px;padding:22px 0;border-bottom:1px solid rgba(243,239,230,.25);align-items:baseline}
-.line strong{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:500}
 .tag{font-size:12px;letter-spacing:.12em;border:1px solid rgba(243,239,230,.45);border-radius:999px;padding:3px 12px;white-space:nowrap}
 .steps{list-style:none;margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .steps li{border-top:2px solid var(--green);padding-top:18px}
@@ -70,11 +64,20 @@ html[lang="ko"] h1{font-size:clamp(32px,5vw,54px)}
  .grid2{grid-template-columns:1fr;gap:24px}
  .cards{grid-template-columns:1fr}
  .steps{grid-template-columns:1fr 1fr}
- .line{grid-template-columns:1fr;gap:6px}
- .tag{justify-self:start}
  .hero{padding:84px 24px 76px}
  section{padding:72px 0}
 }
+.bcards{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.bcard{border:1px solid rgba(243,239,230,.3);border-radius:4px;padding:36px 32px;display:flex;flex-direction:column;align-items:flex-start}
+.bcard h3{font-family:"Cormorant Garamond",serif;font-size:34px;letter-spacing:.12em;margin-bottom:8px}
+.bcard .sub{list-style:none;width:100%;margin:22px 0 8px;border-top:1px solid rgba(243,239,230,.25)}
+.bcard .sub li{display:grid;grid-template-columns:130px 1fr auto;gap:14px;padding:12px 0;border-bottom:1px solid rgba(243,239,230,.25);align-items:baseline;font-size:14px;color:#c7d0c9}
+.bcard .sub strong{font-family:"Cormorant Garamond",serif;font-size:19px;font-weight:500;color:#f3efe6}
+.bcard .tag{margin-top:14px}
+.bcard .sub .tag{margin-top:0}
+.more{margin-top:auto;padding-top:18px;font-size:14px;text-decoration:none;border-bottom:1px solid rgba(243,239,230,.45)}
+html[lang="ko"] .bcard h3{font-family:"Cormorant Garamond",serif;font-weight:500}
+@media (max-width:820px){.bcards{grid-template-columns:1fr}.bcard .sub li{grid-template-columns:1fr auto}.bcard .sub li>span:not(.tag){grid-column:1/-1;order:3}}
 </style>
 </head>
 <body>
@@ -83,7 +86,7 @@ html[lang="ko"] h1{font-size:clamp(32px,5vw,54px)}
   <a class="logo" href="#">MAKER131</a>
   <ul>
    <li><a href="#about"><span data-en>About</span><span data-ko>회사 소개</span></a></li>
-   <li><a href="#nesha">NESHA</a></li>
+   <li><a href="#brands"><span data-en>Brands</span><span data-ko>브랜드</span></a></li>
    <li><a href="#approach"><span data-en>Approach</span><span data-ko>원칙</span></a></li>
    <li><a href="#partners"><span data-en>Partners</span><span data-ko>파트너</span></a></li>
   </ul>
@@ -93,9 +96,9 @@ html[lang="ko"] h1{font-size:clamp(32px,5vw,54px)}
 
 <main>
  <div class="hero wrap">
-  <p class="eyebrow"><span data-en>Made good, from the very beginning</span><span data-ko>처음부터, 참 좋게 지어진</span></p>
-  <h1><span data-en>You are lovely,<br>just as you are.</span><span data-ko>당신은 있는 그대로,<br>참 보기에 좋아요.</span></h1>
-  <p class="lead"><span data-en>Every skin begins beautifully made. We don't try to change it. MAKER131 is creating NESHA, a fragrance-free skincare brand that gently protects the beauty your skin already has, with clean New Zealand ingredients, starting with the most delicate skin of all: a baby's.</span><span data-ko>모든 피부는 처음부터 아름답게 지어졌습니다. 우리는 그 피부를 바꾸려 하지 않습니다. MAKER131은 본래의 아름다움을 순하게 지켜 주는 무향료 스킨케어 NESHA를 뉴질랜드의 깨끗한 원료로 준비하고 있습니다. 그 시작은 가장 연약한 아기 피부입니다.</span></p>
+  <p class="eyebrow"><span data-en>Made good from the very beginning</span><span data-ko>처음부터 아름답게</span></p>
+  <h1><span data-en>You are lovely,<br>just as you are.</span><span data-ko>있는 그대로의 당신이<br>참 보기 좋습니다.</span></h1>
+  <p class="lead"><span data-en>Every skin is beautifully made from the start. We don't try to change it; we help protect it. MAKER131 is building two gentle skincare brands, NESHA and Narié, with clean ingredients from New Zealand.</span><span data-ko>모든 피부는 처음부터 아름답게 만들어졌습니다. 우리는 피부를 바꾸려 하지 않고, 본래의 모습을 지켜 드리려 합니다. MAKER131은 뉴질랜드의 깨끗한 원료로 순한 스킨케어 브랜드 NESHA와 Narié를 준비하고 있습니다.</span></p>
   <div class="rule"></div>
  </div>
 
@@ -103,24 +106,35 @@ html[lang="ko"] h1{font-size:clamp(32px,5vw,54px)}
   <div class="wrap grid2">
    <div>
     <p class="label"><span data-en>About us</span><span data-ko>회사 소개</span></p>
-    <h2><span data-en>A small team with one standard.</span><span data-ko>하나의 기준을 가진 작은 팀.</span></h2>
+    <h2><span data-en>A small team with a simple standard.</span><span data-ko>작은 팀, 분명한 기준.</span></h2>
    </div>
    <div>
-    <p><span data-en>We believe the gentlest standard should be the everyday standard. If a formula is suitable for a newborn's skin, it is a good place to start for the whole family.</span><span data-ko>우리는 가장 순한 기준이 매일의 기준이 되어야 한다고 믿습니다. 신생아 피부에 맞는 처방이라면, 온 가족이 쓰기에도 좋은 출발점입니다.</span></p>
-    <p><span data-en>Based in South Korea, we work with established New Zealand manufacturers to develop simple, transparent formulations, and plan to introduce them first in Korea and then across Asia and the United States.</span><span data-ko>한국에 기반을 두고 뉴질랜드의 검증된 제조사와 함께 단순하고 투명한 처방을 개발합니다. 한국에서 먼저 선보인 뒤 아시아와 미국으로 넓혀 갈 계획입니다.</span></p>
+    <p><span data-en>We believe the gentlest standard should be the everyday standard. If a formula is gentle enough for a newborn, it is gentle enough for the whole family.</span><span data-ko>가장 순한 기준이 곧 매일의 기준이어야 한다고 믿습니다. 갓 태어난 아기에게 순한 처방이라면 온 가족에게도 순합니다.</span></p>
+    <p><span data-en>Based in South Korea, we work with trusted New Zealand manufacturers to create simple, transparent formulas. We plan to launch in Korea first, then expand across Asia and the United States.</span><span data-ko>한국에서 시작해 뉴질랜드의 믿을 수 있는 제조사와 함께 단순하고 투명한 처방을 만듭니다. 한국에 먼저 선보인 뒤 아시아와 미국으로 넓혀 갈 계획입니다.</span></p>
    </div>
   </div>
  </section>
 
- <section id="nesha" class="brand">
+ <section id="brands" class="brand">
   <div class="wrap">
-   <p class="label"><span data-en>Our brand</span><span data-ko>브랜드</span></p>
-   <h2>NESHA</h2>
-   <p class="muted"><span data-en>One gentle formula philosophy, three kinds of skin.</span><span data-ko>하나의 순한 처방 철학, 세 가지 피부.</span></p>
-   <div class="lines">
-    <div class="line"><strong>N°0 Origin</strong><span class="muted"><span data-en>For sensitive, dry baby skin from day one. Gentle wash and barrier cream.</span><span data-ko>태어난 날부터, 민감하고 건조한 아기 피부를 위해. 순한 워시와 장벽 크림.</span></span><span class="tag"><span data-en>First line</span><span data-ko>첫 라인</span></span></div>
-    <div class="line"><strong>N°1 Clarity</strong><span class="muted"><span data-en>Calm, gentle cleansing for blemish-prone adult skin.</span><span data-ko>트러블이 고민인 성인 피부를 위한 순하고 차분한 세정.</span></span><span class="tag"><span data-en>Planned</span><span data-ko>준비 중</span></span></div>
-    <div class="line"><strong>N°3 Harmony</strong><span class="muted"><span data-en>The baby standard, shared by the whole family.</span><span data-ko>아기 기준 그대로, 온 가족이 함께.</span></span><span class="tag"><span data-en>Planned</span><span data-ko>준비 중</span></span></div>
+   <p class="label"><span data-en>Our brands</span><span data-ko>브랜드</span></p>
+   <h2><span data-en>Two brands, one gentle standard.</span><span data-ko>두 브랜드, 하나의 순한 기준.</span></h2>
+   <div class="bcards">
+    <div class="bcard">
+     <h3>NESHA</h3>
+     <p class="muted"><span data-en>Fragrance-free care for the most delicate skin, starting with babies.</span><span data-ko>가장 연약한 피부를 위한 무향료 스킨케어. 아기 피부에서 시작합니다.</span></p>
+     <ul class="sub">
+      <li><strong>N°0 Origin</strong><span><span data-en>Sensitive, dry baby skin</span><span data-ko>민감하고 건조한 아기 피부</span></span><span class="tag"><span data-en>First line</span><span data-ko>첫 라인</span></span></li>
+      <li><strong>N°1 Clarity</strong><span><span data-en>Blemish-prone adult skin</span><span data-ko>트러블이 고민인 성인 피부</span></span><span class="tag"><span data-en>Planned</span><span data-ko>준비 중</span></span></li>
+      <li><strong>N°3 Harmony</strong><span><span data-en>The whole family</span><span data-ko>온 가족</span></span><span class="tag"><span data-en>Planned</span><span data-ko>준비 중</span></span></li>
+     </ul>
+     <a class="more" href="https://neshaofficial.com">neshaofficial.com →</a>
+    </div>
+    <div class="bcard">
+     <h3>Narié</h3>
+     <p class="muted"><span data-en>A new skincare brand from MAKER131. More details coming soon.</span><span data-ko>MAKER131이 준비하는 또 하나의 스킨케어 브랜드입니다. 자세한 소식은 곧 전해 드리겠습니다.</span></p>
+     <span class="tag"><span data-en>In development</span><span data-ko>준비 중</span></span>
+    </div>
    </div>
   </div>
  </section>
@@ -128,17 +142,17 @@ html[lang="ko"] h1{font-size:clamp(32px,5vw,54px)}
  <section id="approach">
   <div class="wrap">
    <p class="label"><span data-en>Our approach</span><span data-ko>우리의 원칙</span></p>
-   <h2><span data-en>Less, but proven.</span><span data-ko>더 적게, 그러나 근거 있게.</span></h2>
+   <h2><span data-en>Less, but better.</span><span data-ko>더 적게, 더 좋게.</span></h2>
    <div class="cards">
-    <div class="card"><span class="num">01</span><h3><span data-en>Fragrance-free</span><span data-ko>무향료 · 무색소</span></h3><p><span data-en>No added fragrance, essential oils or colorants. Every ingredient has a reason to be there.</span><span data-ko>향료, 에센셜오일, 색소를 넣지 않습니다. 모든 성분에는 들어가야 할 이유가 있습니다.</span></p></div>
-    <div class="card"><span class="num">02</span><h3><span data-en>New Zealand sourced</span><span data-ko>뉴질랜드 원료</span></h3><p><span data-en>We are researching New Zealand ingredients such as lanolin, oat and native plant extracts, working with local manufacturers.</span><span data-ko>라놀린, 귀리, 뉴질랜드 자생 식물 추출물 등 뉴질랜드 원료를 현지 제조사와 함께 연구·검토하고 있습니다.</span></p></div>
-    <div class="card"><span class="num">03</span><h3><span data-en>Evidence first</span><span data-ko>근거 우선</span></h3><p><span data-en>Safety testing is planned before launch, and full ingredient lists will be published with every product.</span><span data-ko>출시 전 안전성 시험을 진행할 예정이며, 모든 제품의 전성분을 공개합니다.</span></p></div>
+    <div class="card"><span class="num">01</span><h3><span data-en>Fragrance-free</span><span data-ko>무향료 · 무색소</span></h3><p><span data-en>No added fragrance, essential oils or colorants. Every ingredient is there for a reason.</span><span data-ko>향료, 에센셜 오일, 색소를 넣지 않습니다. 모든 성분은 꼭 필요한 이유가 있을 때만 담습니다.</span></p></div>
+    <div class="card"><span class="num">02</span><h3><span data-en>Sourced from New Zealand</span><span data-ko>뉴질랜드 원료</span></h3><p><span data-en>Together with local manufacturers, we are exploring New Zealand ingredients such as lanolin, oats and native plant extracts.</span><span data-ko>라놀린, 귀리, 뉴질랜드 자생 식물 추출물 등을 현지 제조사와 함께 연구하고 있습니다.</span></p></div>
+    <div class="card"><span class="num">03</span><h3><span data-en>Evidence first</span><span data-ko>근거 우선</span></h3><p><span data-en>We plan to complete safety testing before launch and will publish the full ingredient list for every product.</span><span data-ko>출시 전에 안전성 시험을 마치고, 모든 제품의 전성분을 공개합니다.</span></p></div>
    </div>
    <ol class="steps">
-    <li><b><span data-en>Partner selection</span><span data-ko>제조사 선정</span></b><span><span data-en>New Zealand manufacturing partners</span><span data-ko>뉴질랜드 제조 파트너</span></span></li>
-    <li><b><span data-en>Formulation</span><span data-ko>처방 확정</span></b><span><span data-en>Sample evaluation and selection</span><span data-ko>샘플 평가와 선정</span></span></li>
+    <li><b><span data-en>Choosing partners</span><span data-ko>제조 파트너 선정</span></b><span><span data-en>New Zealand manufacturers</span><span data-ko>뉴질랜드 제조사</span></span></li>
+    <li><b><span data-en>Formulation</span><span data-ko>처방 확정</span></b><span><span data-en>Sample testing and selection</span><span data-ko>샘플 테스트와 선정</span></span></li>
     <li><b><span data-en>Safety testing</span><span data-ko>안전성 시험</span></b><span><span data-en>Low-irritation testing before launch</span><span data-ko>출시 전 저자극 시험</span></span></li>
-    <li><b><span data-en>Launch</span><span data-ko>출시</span></b><span><span data-en>Korea first, planned for 2027</span><span data-ko>한국 먼저, 2027년 예정</span></span></li>
+    <li><b><span data-en>Launch</span><span data-ko>출시</span></b><span><span data-en>Korea first, planned for 2027</span><span data-ko>2027년 한국 출시 예정</span></span></li>
    </ol>
   </div>
  </section>
@@ -146,9 +160,9 @@ html[lang="ko"] h1{font-size:clamp(32px,5vw,54px)}
  <section id="partners" class="partner">
   <div class="wrap">
    <p class="label"><span data-en>Partners</span><span data-ko>파트너</span></p>
-   <h2><span data-en>Building with New Zealand makers.</span><span data-ko>뉴질랜드의 제조사와 함께 만듭니다.</span></h2>
-   <p class="lead"><span data-en>We are looking for GMP-certified New Zealand manufacturers with experience in baby and sensitive-skin products.</span><span data-ko>영유아·민감 피부 제품 경험을 갖춘 GMP 인증 뉴질랜드 제조사와 협력하고자 합니다.</span></p>
-   <span class="note"><span data-en>Contact details coming soon</span><span data-ko>연락처는 곧 안내드리겠습니다</span></span>
+   <h2><span data-en>Made with New Zealand partners.</span><span data-ko>뉴질랜드 파트너와 함께 만듭니다.</span></h2>
+   <p class="lead"><span data-en>We are looking to work with GMP-certified New Zealand manufacturers experienced in baby and sensitive-skin products.</span><span data-ko>영유아·민감 피부 제품 경험이 있는 GMP 인증 뉴질랜드 제조사와 협력하고자 합니다.</span></p>
+   <span class="note"><span data-en>Contact details coming soon</span><span data-ko>연락처는 곧 안내해 드리겠습니다</span></span>
   </div>
  </section>
 </main>
@@ -156,16 +170,16 @@ html[lang="ko"] h1{font-size:clamp(32px,5vw,54px)}
 <footer>
  <div class="wrap">
   <span>© 2026 MAKER131</span>
-  <span><span data-en>NESHA is a brand in development by MAKER131.</span><span data-ko>NESHA는 MAKER131이 준비 중인 브랜드입니다.</span></span>
+  <span><span data-en>NESHA and Narié are brands in development by MAKER131.</span><span data-ko>NESHA와 Narié는 MAKER131이 준비 중인 브랜드입니다.</span></span>
  </div>
 </footer>
 
 <script>
 (function(){
  var root=document.documentElement,btn=document.getElementById('lang');
- function set(l){root.lang=l;btn.textContent=l==='ko'?'English':'한국어';try{localStorage.setItem('lang',l)}catch(e){}}
- var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
- set(saved||((navigator.language||'').toLowerCase().indexOf('ko')===0?'ko':'en'));
+ function set(l){root.lang=l;btn.textContent=l==='ko'?'English':'한국어';try{localStorage.setItem('m131lang',l)}catch(e){}}
+ var saved=null;try{saved=localStorage.getItem('m131lang')}catch(e){}
+ set(saved==='ko'?'ko':'en');
  btn.addEventListener('click',function(){set(root.lang==='ko'?'en':'ko')});
 })();
 </script>
