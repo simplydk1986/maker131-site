@@ -18,7 +18,9 @@ a{color:inherit}
 html[lang="ko"] body{word-break:keep-all}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 header{position:sticky;top:0;z-index:10;background:rgba(247,244,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px}
+.nav .lang{justify-self:end}
+.logo{justify-self:start;font-variant-numeric:lining-nums}
 .logo{font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600;letter-spacing:.14em;text-decoration:none}
 .nav ul{display:flex;gap:28px;list-style:none;font-size:14px}
 .nav ul a{text-decoration:none;color:var(--muted)}
@@ -27,7 +29,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(247,244,238,.92);backdro
 .lang:hover{background:var(--sand)}
 .hero{padding:120px 24px 110px;text-align:center}
 .eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:22px}
-h1,h2,h3{font-family:"Cormorant Garamond","Noto Sans KR",serif;font-weight:500;line-height:1.2}
+h1,h2,h3{font-family:"Cormorant Garamond","Noto Sans KR",serif;font-weight:500;line-height:1.2;font-variant-numeric:lining-nums}
 h1{font-size:clamp(40px,6.4vw,72px);max-width:820px;margin:0 auto 26px}
 .lead{font-size:17px;color:var(--muted);max-width:620px;margin:0 auto}
 .rule{width:56px;height:1px;background:var(--green);margin:40px auto 0}
@@ -61,6 +63,7 @@ html[lang="ko"] h1,html[lang="ko"] h2,html[lang="ko"] h3{font-family:"Noto Sans 
 html[lang="ko"] h1{font-size:clamp(32px,5vw,54px)}
 @media (max-width:820px){
  .nav ul{display:none}
+ .nav{grid-template-columns:1fr auto}
  .grid2{grid-template-columns:1fr;gap:24px}
  .cards{grid-template-columns:1fr}
  .steps{grid-template-columns:1fr 1fr}
@@ -98,7 +101,7 @@ html[lang="ko"] .bcard h3{font-family:"Cormorant Garamond",serif;font-weight:500
  <div class="hero wrap">
   <p class="eyebrow"><span data-en>Made good from the very beginning</span><span data-ko>처음부터 아름답게</span></p>
   <h1><span data-en>You are lovely,<br>just as you are.</span><span data-ko>있는 그대로의 당신이<br>참 보기 좋습니다.</span></h1>
-  <p class="lead"><span data-en>Every skin is beautifully made from the start. We don't try to change it; we help protect it. MAKER131 (pronounced “Maker One Thirty-One”) is building two brands with clean ingredients from New Zealand: NESHA, gentle skincare, and Narié, solid fragrance.</span><span data-ko>모든 피부는 처음부터 아름답게 만들어졌습니다. 우리는 피부를 바꾸려 하지 않고, 본래의 모습을 지켜 드리려 합니다. MAKER131(메이커 원써티원)은 뉴질랜드의 깨끗한 원료로 두 브랜드를 준비하고 있습니다. 순한 스킨케어 NESHA, 그리고 고체 향 브랜드 Narié입니다.</span></p>
+  <p class="lead"><span data-en>Every skin is beautifully made from the start. We don't try to change it; we help protect it. Maker One Thirty-One is building two brands with clean ingredients from New Zealand: NESHA, gentle skincare, and Narié, solid fragrance.</span><span data-ko>모든 피부는 처음부터 아름답게 만들어졌습니다. 우리는 피부를 바꾸려 하지 않고, 본래의 모습을 지켜 드리려 합니다. MAKER131(메이커 원써티원)은 뉴질랜드의 깨끗한 원료로 두 브랜드를 준비하고 있습니다. 순한 스킨케어 NESHA, 그리고 고체 향 브랜드 Narié입니다.</span></p>
   <div class="rule"></div>
  </div>
 
