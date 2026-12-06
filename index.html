@@ -87,6 +87,16 @@ html[lang="ko"] .bcard h3{font-family:"Cormorant Garamond",serif;font-weight:500
 .narie .sub{margin-top:10px;border-top-color:rgba(197,164,126,.35)}
 .narie .sub li{grid-template-columns:150px 1fr;border-bottom-color:rgba(197,164,126,.25)}
 .house.nh{color:#c9d6c4}
+.nesha{border-color:rgba(201,214,196,.5);background:linear-gradient(180deg,rgba(201,214,196,.07),rgba(201,214,196,0))}
+.nesha .coll{color:#d9e4d4}
+.nesha .sub{margin-top:10px;border-top-color:rgba(201,214,196,.3)}
+.nesha .sub li{grid-template-columns:150px 1fr;border-bottom-color:rgba(201,214,196,.2)}
+.bcard .sub strong{font-variant-numeric:lining-nums}
+.foot{margin-top:auto;padding-top:22px;width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot .tag{margin-top:0!important}
+.foot .more{margin-top:0;padding-top:0}
+.tag.sage{border-color:rgba(201,214,196,.6);color:#d9e4d4}
+@media (max-width:820px){.nesha .sub li{grid-template-columns:1fr}.nesha .sub li>span{grid-column:auto;order:0}}
 .tag.gold{border-color:rgba(197,164,126,.7);color:#e3cfae;margin-top:22px}
 @media (max-width:820px){.narie .sub li{grid-template-columns:1fr}.narie .sub li>span{grid-column:auto;order:0}}
 @media (max-width:820px){.bcards{grid-template-columns:1fr}.bcard .sub li{grid-template-columns:1fr auto}.bcard .sub li>span:not(.tag){grid-column:1/-1;order:3}}
@@ -132,16 +142,17 @@ html[lang="ko"] .bcard h3{font-family:"Cormorant Garamond",serif;font-weight:500
    <p class="label"><span data-en>Our brands</span><span data-ko>브랜드</span></p>
    <h2><span data-en>Two brands, one standard of care.</span><span data-ko>두 브랜드, 하나의 기준.</span></h2>
    <div class="bcards">
-    <div class="bcard">
+    <div class="bcard nesha">
      <h3>NESHA</h3>
-     <p class="house nh"><span data-en>Gentle Skincare · New Zealand</span><span data-ko>순한 스킨케어 · 뉴질랜드</span></p>
-     <p class="muted"><span data-en>Fragrance-free care for the most delicate skin, starting with babies.</span><span data-ko>가장 연약한 피부를 위한 무향료 스킨케어. 아기 피부에서 시작합니다.</span></p>
+     <p class="house nh"><span data-en>Skincare Atelier · New Zealand</span><span data-ko>스킨케어 아틀리에 · 뉴질랜드</span></p>
+     <p class="muted"><span data-en>Pure, fragrance-free skincare composed for the most delicate skin. Born from the first days of life, and made with care in New Zealand.</span><span data-ko>가장 연약한 피부를 위해 지은 무향료 스킨케어. 생애 첫날의 피부에서 출발해, 뉴질랜드에서 정성껏 만듭니다.</span></p>
+     <p class="coll"><span data-en>Three lines · One gentle standard</span><span data-ko>세 개의 라인 · 하나의 순한 기준</span></p>
      <ul class="sub">
-      <li><strong>N°0 Origin</strong><span><span data-en>Sensitive, dry baby skin</span><span data-ko>민감하고 건조한 아기 피부</span></span><span class="tag"><span data-en>First line</span><span data-ko>첫 라인</span></span></li>
-      <li><strong>N°1 Clarity</strong><span><span data-en>Blemish-prone adult skin</span><span data-ko>트러블이 고민인 성인 피부</span></span><span class="tag"><span data-en>Planned</span><span data-ko>준비 중</span></span></li>
-      <li><strong>N°3 Harmony</strong><span><span data-en>The whole family</span><span data-ko>온 가족</span></span><span class="tag"><span data-en>Planned</span><span data-ko>준비 중</span></span></li>
+      <li><strong>N°0 Origin</strong><span><span data-en>From the first day, for delicate baby skin</span><span data-ko>태어난 날부터, 연약한 아기 피부를 위해</span></span></li>
+      <li><strong>N°1 Clarity</strong><span><span data-en>Calm, clear care for blemish-prone skin</span><span data-ko>트러블 피부를 위한 맑고 차분한 케어</span></span></li>
+      <li><strong>N°3 Harmony</strong><span><span data-en>One gentle ritual for the whole family</span><span data-ko>온 가족이 함께 쓰는 순한 루틴</span></span></li>
      </ul>
-     <a class="more" href="https://neshaofficial.com">neshaofficial.com →</a>
+     <div class="foot"><span class="tag sage"><span data-en>Launching 2027</span><span data-ko>2027년 출시 예정</span></span><a class="more" href="https://neshaofficial.com">neshaofficial.com →</a></div>
     </div>
     <div class="bcard narie">
      <h3>Narié</h3>
@@ -154,7 +165,7 @@ html[lang="ko"] .bcard h3{font-family:"Cormorant Garamond",serif;font-weight:500
       <li><strong>Lake Wakatipu</strong><span><span data-en>Fern, green leaves, moss</span><span data-ko>고사리, 그린 리프, 이끼</span></span></li>
       <li><strong>Wildflower</strong><span><span data-en>Mānuka honey, wildflowers, citrus</span><span data-ko>마누카 꿀, 들꽃, 시트러스</span></span></li>
      </ul>
-     <span class="tag gold"><span data-en>In development</span><span data-ko>준비 중</span></span>
+     <div class="foot"><span class="tag gold"><span data-en>In development</span><span data-ko>준비 중</span></span></div>
     </div>
    </div>
   </div>
