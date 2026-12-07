@@ -95,15 +95,16 @@ html[lang="ko"] .quote{font-family:var(--kdisp);font-style:normal;font-weight:40
 .houses .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:72px}
 .hgrid{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(220px,1fr) repeat(5,auto);gap:0 2px;background:var(--hair2);border:1px solid var(--hair2)}
 .house{position:relative;min-height:780px;overflow:hidden;background:var(--black);grid-row:span 6;display:grid;grid-template-rows:subgrid;align-content:end;padding:56px 52px 52px;isolation:isolate}
-.house>h3{grid-row:2;align-self:end;height:1.1em;display:flex;align-items:flex-end}
-.house>.what,.house>.d,.house>ul,.house>.foot{align-self:start}
+.house>h3{grid-row:2;align-self:end;height:clamp(52px,5.6vw,82px);display:flex;align-items:flex-end}
+.house>.what{grid-row:3}.house>.d{grid-row:4}.house>ul{grid-row:5}.house>.foot{grid-row:6}
+.house>.what,.house>.d,.house>ul{align-self:start}
 .house video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:grayscale(.85) brightness(.42) contrast(1.05);transform:scale(1.04);transition:filter 1.4s ease,transform 6s ease}
 .house::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(14,13,11,.25) 0%,rgba(14,13,11,.55) 45%,rgba(14,13,11,.94) 100%)}
 .house:hover video{filter:grayscale(.1) brightness(.62) contrast(1);transform:scale(1)}
 .house .no{position:absolute;top:44px;left:52px;font-family:var(--disp);font-size:15px;letter-spacing:.2em;color:var(--brass)}
 .house .no2{position:absolute;top:44px;right:52px;color:var(--dim)}
 .house h3{font-family:var(--cap);font-weight:500;font-size:clamp(46px,5vw,72px);letter-spacing:.14em;line-height:1;margin-right:-.14em}
-.house.narie h3{font-family:"Italiana",var(--disp);font-weight:400;font-size:clamp(50px,5.4vw,78px);letter-spacing:.1em;text-transform:none;margin-right:-.1em}
+.house.narie h3{font-family:"Italiana",var(--disp);font-weight:400;font-size:clamp(46px,5vw,72px);letter-spacing:.1em;text-transform:none;margin-right:-.1em}
 .house .what{margin:16px 0 22px;color:var(--brass2)}
 .house p.d{color:#c9c2b4;max-width:30em;font-size:15.5px}
 .house ul{list-style:none;margin-top:30px;border-top:1px solid var(--hair2)}
@@ -161,7 +162,7 @@ footer{border-top:1px solid var(--hair2);padding:90px 0 44px;overflow:hidden}
  .houses .head{flex-direction:column;align-items:flex-start}
  .hgrid{grid-template-columns:1fr;grid-template-rows:none;gap:2px}
  .house{grid-row:auto;display:flex;flex-direction:column;justify-content:flex-end;min-height:640px;padding:44px 28px 36px}
- .house>h3{height:auto}
+ .house>h3,.house>.what,.house>.d,.house>ul,.house>.foot{grid-row:auto;height:auto}
  .house .no{left:28px;top:32px}.house .no2{right:28px;top:32px}
  .prin{grid-template-columns:1fr}
  .prin div,.prin div+div{padding:36px 0 0;border-left:none}
