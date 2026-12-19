@@ -223,6 +223,10 @@ footer a{white-space:nowrap}
 h1,h2,h3,.display,.kh,blockquote,.lead{text-wrap:balance}
 p,li,.body,.d{text-wrap:pretty}
 body{word-break:keep-all;overflow-wrap:break-word}
+
+.socials .srow{grid-template-columns:minmax(0,1fr) minmax(0,1fr) 136px}
+.socials .si{justify-content:flex-start;width:136px}
+@media (max-width:600px){.socials .srow{grid-template-columns:minmax(0,1fr) 136px}.socials .si{grid-column:2}}
 </style>
 </head>
 <body>
